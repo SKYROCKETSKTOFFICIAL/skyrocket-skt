@@ -40,3 +40,20 @@ SKYROCKET aims to maintain transparent public documentation and regular project 
 ## Disclaimer
 
 Cryptocurrency involves financial risk. No profits or returns are guaranteed. Always conduct your own research.
+
+## 7. Current Holder Distribution
+
+Based on the BscScan holder snapshot:
+
+| Holder Category | Quantity | Percentage |
+|---|---:|---:|
+| Creator Wallet | 8,290,527.9593 SKT | 82.9053% |
+| Gift to Individual Holder | 1,211,669.0087 SKT | 12.1167% |
+| PancakeSwap V2 LP | 272,810.6622 SKT | 2.7281% |
+| Other Holders | 224,992.3698 SKT | 2.2499% |
+
+The gift allocation was transferred to an individual holder for long-term holding.
+
+This allocation is not locked through a smart contract.
+
+Note: These figures represent a BscScan snapshot and may change as transactions occur.
