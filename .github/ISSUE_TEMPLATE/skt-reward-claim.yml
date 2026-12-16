@@ -2,7 +2,7 @@
 name: SKT Community Reward Claim
 description: Apply for SKYROCKET community rewards
 title: "[SKT Reward Claim]"
-labels: ["reward-claim"]
+labels:  ["reward-claim", "Reward-Pending"]
 body:
   - type: markdown
     attributes:
