@@ -17,7 +17,7 @@
 
 Total Supply: 10,000,000 SKT
 
-Circulating supply and holder distribution are pending verification.
+A current holder distribution snapshot is provided in Section 7. Circulating supply classification and holder details remain subject to independent verification on BscScan.
 
 ## 3. Token Distribution
 
