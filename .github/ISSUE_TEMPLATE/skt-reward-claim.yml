@@ -1,0 +1,58 @@
+
+name: SKT Community Reward Claim
+description: Apply for SKYROCKET community rewards
+title: "[SKT Reward Claim]"
+labels: ["reward-claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for supporting SKYROCKET.
+        Submit your genuine contribution details.
+
+  - type: input
+    id: telegram
+    attributes:
+      label: Telegram Username
+      placeholder: "@username"
+    validations:
+      required: true
+
+  - type: input
+    id: wallet
+    attributes:
+      label: BNB Smart Chain Wallet Address
+      placeholder: "0x..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Reward Category
+      options:
+        - Community Engagement
+        - Social Media Promotion
+        - Referral Rewards
+        - Content Creation
+        - Development Support
+        - Special Community Rewards
+    validations:
+      required: true
+
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Describe Your Contribution
+      description: Explain what you did for SKYROCKET.
+    validations:
+      required: true
+
+  - type: input
+    id: proof
+    attributes:
+      label: Proof Link
+      description: Link to your contribution.
+    validations:
+      required: true
+      
