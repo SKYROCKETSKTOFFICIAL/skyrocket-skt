@@ -29,9 +29,12 @@ Liquidity amount, LP ownership and lock status require independent verification.
 
 ## 5. Security Reporting
 
-Users can report suspected security issues through the official project communication channels.
+Users can report suspected security issues through the official SKYROCKET Telegram channel:
 
-Never share private keys, wallet seed phrases or passwords.
+- Telegram: https://t.me/SkyrocketSKTOfficial
+
+For security reasons, never share private keys, wallet seed phrases or passwords.
+
 
 ## 6. Risk Disclosure
 
