@@ -59,3 +59,17 @@ SKT is a cryptocurrency token and involves financial risk. This project does not
 ---
 
 **SKYROCKET (SKT) — Building Together. Growing Together.**
+
+## Official Documentation
+
+- [Tokenomics](TOKENOMICS.md)
+- [Development Roadmap](ROADMAP.md)
+- [Security Policy](SECURITY.md)
+- [Project Updates](UPDATES.md)
+- [Official Whitepaper](WHITEPAPER.md)
+
+## Official Contract
+
+BNB Smart Chain (BEP-20):
+
+0xce0b332302dbc8427a6d08026bec614b50414b36
